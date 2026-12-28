@@ -8,7 +8,7 @@ A security operations center for your own home: what is on the network, what hap
 | [Wazuh](https://wazuh.com/) (from the Wazuh lab) | What happened on my computers? |
 | [Grafana](https://grafana.com/) | What does the last day look like at a glance? |
 
-**Do the [Wazuh lab](https://github.com/Slumpy-Grumpy/wazuh-siem-lab) first.** This lab runs on the same machine and reads its alerts. It worked with 8 GB of memory for a short test; 10 GB is safer. NetAlertX needs Linux and a **Bridged Adapter**; otherwise it only sees VirtualBox's own network.
+**Do the [Wazuh lab](https://github.com/mohannad-elkhaldy/wazuh-siem-lab) first.** This lab runs on the same machine and reads its alerts. It worked with 8 GB of memory for a short test; 10 GB is safer. NetAlertX needs Linux and a **Bridged Adapter**; otherwise it only sees VirtualBox's own network.
 
 Only scan a network you own or have permission to scan.
 

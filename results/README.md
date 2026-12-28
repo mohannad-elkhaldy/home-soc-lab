@@ -1,10 +1,10 @@
 # Result
 
-28 December 2026. NetAlertX 26.12.0 and Grafana 13.4.1 ran in Docker on the Kali machine from the [Wazuh lab](https://github.com/Slumpy-Grumpy/wazuh-siem-lab), next to the Wazuh server. The machine had 4 processor cores and 8 GB of memory.
+28 December 2026. NetAlertX 26.12.0 and Grafana 13.4.1 ran in Docker on the Kali machine from the [Wazuh lab](https://github.com/mohannad-elkhaldy/wazuh-siem-lab), next to the Wazuh server. The machine had 4 processor cores and 8 GB of memory.
 
 ## Dashboard
 
-Grafana read the alerts from the two tests in the [Wazuh results](https://github.com/Slumpy-Grumpy/wazuh-siem-lab/blob/main/results/README.md).
+Grafana read the alerts from the two tests in the [Wazuh results](https://github.com/mohannad-elkhaldy/wazuh-siem-lab/blob/main/results/README.md).
 
 | Panel | Expected | Shown |
 | --- | --- | --- |
