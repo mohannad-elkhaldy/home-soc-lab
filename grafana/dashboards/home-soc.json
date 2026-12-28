@@ -233,7 +233,7 @@
             "uid": "wazuh-alerts"
           },
           "queryType": "lucene",
-          "query": "rule.groups:authentication_failed",
+          "query": "rule.groups:(authentication_failed OR authentication_failures)",
           "alias": "",
           "format": "table",
           "timeField": "timestamp",
