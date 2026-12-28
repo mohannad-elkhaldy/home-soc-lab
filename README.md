@@ -8,9 +8,11 @@ A security operations center for your own home: what is on the network, what hap
 | [Wazuh](https://wazuh.com/) (from the Wazuh lab) | What happened on my computers? |
 | [Grafana](https://grafana.com/) | What does the last day look like at a glance? |
 
-**Do the [Wazuh lab](https://github.com/Slumpy-Grumpy/wazuh-siem-lab) first.** This lab runs on the same Ubuntu machine and reads its alerts. Give that machine 10 GB of memory. NetAlertX needs Linux and a **Bridged Adapter**; otherwise it only sees VirtualBox's own network.
+**Do the [Wazuh lab](https://github.com/Slumpy-Grumpy/wazuh-siem-lab) first.** This lab runs on the same machine and reads its alerts. It worked with 8 GB of memory for a short test; 10 GB is safer. NetAlertX needs Linux and a **Bridged Adapter**; otherwise it only sees VirtualBox's own network.
 
 Only scan a network you own or have permission to scan.
+
+**Tested:** the dashboard showed all 16 file changes and 10 failed logins from the Wazuh lab. [See the result](results/README.md).
 
 ## 1. Start
 
@@ -50,10 +52,11 @@ The guide for the video also sends file alerts to Airia, an outside AI service, 
 
 - `network single-node_default not found`: the Wazuh stack is not running. Start it in `~/wazuh-docker/single-node`.
 - Grafana says "No data": widen the time range, then test **Connections > Data sources > Wazuh alerts**.
+- The first scan takes very long: remove Docker's network (`172.18.0.0/16` or similar) from **Networks to scan**. It has 65,536 addresses.
 - NetAlertX finds nothing: check the network range, the card name and the Bridged Adapter setting.
 
 ## Status
 
-Ready to run, results to come. The setup files were checked piece by piece, but have not yet been run from start to finish on real machines.
+The dashboard and device scan were run on 28 December 2026, on Kali. Scanning a home network and the attack in step 5 have not been tested yet.
 
 Built as a learning project with an AI coding assistant. The idea comes from [a video by The Social Dork](https://www.youtube.com/watch?v=nuYT-fZgAVk).
