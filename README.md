@@ -59,4 +59,4 @@ The guide for the video also sends file alerts to Airia, an outside AI service, 
 
 The dashboard and device scan were run on 28 December 2026, on Kali. Scanning a home network and the attack in step 5 have not been tested yet.
 
-Built as a learning project with an AI coding assistant. The idea comes from [a video by The Social Dork](https://www.youtube.com/watch?v=nuYT-fZgAVk).
+Built as a learning project. The idea comes from [a video by The Social Dork](https://www.youtube.com/watch?v=nuYT-fZgAVk).

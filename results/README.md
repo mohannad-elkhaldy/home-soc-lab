@@ -35,5 +35,3 @@ An example incident note for the failed logins is in [incident-failed-logins.md]
 - The home Wi-Fi was not scanned. The machine was on VirtualBox's private networks, so phones and other devices could not appear.
 - The "new device" alert, the SSH attack in step 5 and the lower dashboard panels were not checked.
 - The table of common alerts can be slightly off. It showed 8 for an alert that was raised 9 times.
-
-The lab was built and tested with the help of an AI assistant.
